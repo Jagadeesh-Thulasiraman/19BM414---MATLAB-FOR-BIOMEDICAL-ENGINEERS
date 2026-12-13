@@ -1,1 +1,34 @@
+**AIM:**:
 
+
+To visualize biomedical measurements using multiple MATLAB graph types and calculate summary statistics. INPUT Teaching biomedical data are generated in the program. They can be replaced with a faculty-approved CSV/MAT dataset.
+
+
+**INPUT**:
+
+Teaching biomedical data are generated in the program. They can be replaced with a faculty-approved CSV/MAT dataset. 
+
+
+**THEORY / PRINCIPLE**:
+
+
+Biomedical visualization is important for identifying trends, variability, distributions and relationships. Line plots, histograms, boxplots and scatter plots provide complementary views of biomedical measurements.
+
+
+
+<img width="1092" height="335" alt="image" src="https://github.com/user-attachments/assets/581a0f2e-669f-48c7-8743-d61ce87d60a0" />
+
+PROCEDURE
+1. Generate or import the biomedical measurements.
+2. Plot a physiological time series.
+3. Create a two-variable time plot.
+4.Create a histogram.
+5. Create a boxplot.
+6. Create a scatter plot.
+7. Calculate means, standard deviation, minimum and correlation.
+
+
+**RESULT**:
+
+
+The experiment was performed successfully using MATLAB. The input was processed according to the stated method and the expected biomedical output was obtained.
